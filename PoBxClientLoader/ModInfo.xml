@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<xml>
+	<Name value="PoBxClientLoader" />
+	<DisplayName value="PoBx Client" />
+	<Description value="Enables in-game server switching on the PoBx cluster and repairs the broken Steam connect/invite handling. Loads the current client mod from GitHub on every start." />
+	<Author value="PoBx" />
+	<Version value="1.0.0.0" />
+	<Website value="" />
+	<!--
+	    SkipWithAntiCheat is deliberately NOT set. With EAC enabled the game refuses
+	    to load any mod that ships a DLL, and we want that refusal to be loud: the
+	    main menu then reports the mod as incompatible, which tells the player
+	    exactly what to change (start the game with EAC disabled). Setting the flag
+	    would skip us silently and leave players wondering why switching is dead.
+	-->
+</xml>
